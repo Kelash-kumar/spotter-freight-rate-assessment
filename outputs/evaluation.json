@@ -1,0 +1,235 @@
+{
+  "rolling": {
+    "2025-05": {
+      "train_rows": 19110,
+      "train_through": "2025-04-30",
+      "baseline": {
+        "rows": 4913,
+        "mae": 190.7208767940378,
+        "rmse": 581.6770623978973,
+        "mape_pct": 10.65109331223123,
+        "median_ae": 129.29161998486052,
+        "bias": -50.31094954711444
+      },
+      "models": {
+        "market_spline": {
+          "fit_rows": 18836,
+          "rows": 4913,
+          "mae": 78.90274174796694,
+          "rmse": 552.1108178470754,
+          "mape_pct": 3.9492411895176063,
+          "median_ae": 21.902256972217856,
+          "bias": -27.795042891822757
+        },
+        "day_adjusted": {
+          "fit_rows": 18836,
+          "rows": 4913,
+          "mae": 94.35576194248873,
+          "rmse": 555.6575204397355,
+          "mape_pct": 4.473896987921984,
+          "median_ae": 33.72042414635598,
+          "bias": -64.51301808037856
+        }
+      }
+    },
+    "2025-07": {
+      "train_rows": 28806,
+      "train_through": "2025-06-30",
+      "baseline": {
+        "rows": 4912,
+        "mae": 209.59161288095027,
+        "rmse": 661.1973990064306,
+        "mape_pct": 9.788658451212592,
+        "median_ae": 115.55945817633491,
+        "bias": -0.17669584600839358
+      },
+      "models": {
+        "market_spline": {
+          "fit_rows": 28408,
+          "rows": 4912,
+          "mae": 90.39433383494803,
+          "rmse": 626.9825830250833,
+          "mape_pct": 3.62746145382658,
+          "median_ae": 24.285757156795967,
+          "bias": -52.34077626882606
+        },
+        "day_adjusted": {
+          "fit_rows": 28408,
+          "rows": 4912,
+          "mae": 87.64587648258816,
+          "rmse": 625.2373369978877,
+          "mape_pct": 3.5152483600522277,
+          "median_ae": 21.996776686100475,
+          "bias": -42.654365161571185
+        }
+      }
+    },
+    "2025-08": {
+      "train_rows": 33718,
+      "train_through": "2025-07-31",
+      "baseline": {
+        "rows": 4759,
+        "mae": 241.1093818845451,
+        "rmse": 667.6403099712094,
+        "mape_pct": 10.506955194346713,
+        "median_ae": 110.6018913366056,
+        "bias": 91.73948697240952
+      },
+      "models": {
+        "market_spline": {
+          "fit_rows": 33255,
+          "rows": 4759,
+          "mae": 109.70913838596596,
+          "rmse": 621.102177135877,
+          "mape_pct": 5.017093370188218,
+          "median_ae": 46.59152029291499,
+          "bias": -85.23830040361901
+        },
+        "day_adjusted": {
+          "fit_rows": 33255,
+          "rows": 4759,
+          "mae": 87.51747140600324,
+          "rmse": 613.2078940240013,
+          "mape_pct": 4.051005505151782,
+          "median_ae": 24.878190233572695,
+          "bias": 0.9121975399954338
+        }
+      }
+    },
+    "2025-09": {
+      "train_rows": 38477,
+      "train_through": "2025-08-31",
+      "baseline": {
+        "rows": 4670,
+        "mae": 227.3228443336537,
+        "rmse": 657.0658007591788,
+        "mape_pct": 10.03641438048338,
+        "median_ae": 117.74030399063895,
+        "bias": 46.35455569023145
+      },
+      "models": {
+        "market_spline": {
+          "fit_rows": 37946,
+          "rows": 4670,
+          "mae": 175.71737615487532,
+          "rmse": 636.1637200143525,
+          "mape_pct": 7.217580801029519,
+          "median_ae": 101.13843562022748,
+          "bias": -157.5159578833881
+        },
+        "day_adjusted": {
+          "fit_rows": 37946,
+          "rows": 4670,
+          "mae": 104.0886319592665,
+          "rmse": 615.8975160641335,
+          "mape_pct": 4.270676497269778,
+          "median_ae": 34.69699229968836,
+          "bias": -75.92940871859449
+        }
+      }
+    }
+  },
+  "mean_development_mae": {
+    "market_spline": 113.68089753093906,
+    "day_adjusted": 93.40193544758665
+  },
+  "selected_model": "day_adjusted",
+  "october_holdout": {
+    "train_rows": 43147,
+    "train_through": "2025-09-30",
+    "baseline": {
+      "rows": 4853,
+      "mae": 231.30495570141687,
+      "rmse": 683.8653433130296,
+      "mape_pct": 10.927255954373813,
+      "median_ae": 114.08255974557022,
+      "bias": 36.74551877695929
+    },
+    "models": {
+      "day_adjusted": {
+        "fit_rows": 42552,
+        "rows": 4853,
+        "mae": 104.33740834334768,
+        "rmse": 648.5836908784619,
+        "mape_pct": 4.852577039354394,
+        "median_ae": 32.15161271743591,
+        "bias": -71.02183600124773
+      }
+    }
+  },
+  "unseen_city_stress": {
+    "withheld_cities": [
+      "Bakersfield",
+      "Hartford",
+      "Memphis",
+      "New York",
+      "San Antonio",
+      "Toledo",
+      "Tulsa",
+      "Washington"
+    ],
+    "train_rows": 31873,
+    "train_through": "2025-09-30",
+    "baseline": {
+      "rows": 1288,
+      "mae": 233.3306474713284,
+      "rmse": 748.2389967453204,
+      "mape_pct": 11.194473530660872,
+      "median_ae": 107.52103913361222,
+      "bias": 57.5974561390904
+    },
+    "models": {
+      "day_adjusted": {
+        "fit_rows": 31416,
+        "rows": 1288,
+        "mae": 106.66703830252686,
+        "rmse": 724.1727403031044,
+        "mape_pct": 5.236861073420002,
+        "median_ae": 33.70430140420132,
+        "bias": -69.05738042523222
+      }
+    }
+  },
+  "data_audit": {
+    "labeled": {
+      "rows": 48000,
+      "first_date": "2025-01-01",
+      "last_date": "2025-10-31",
+      "missing_weight": 300,
+      "nonpositive_weight": 292,
+      "missing_market_index": 374,
+      "duplicate_rows_excluding_id": 0
+    },
+    "final_validation": {
+      "rows": 12000,
+      "first_date": "2025-11-01",
+      "last_date": "2025-12-31",
+      "missing_weight": 165,
+      "nonpositive_weight": 145,
+      "missing_market_index": 249,
+      "duplicate_rows_excluding_id": 0,
+      "loads_with_unseen_city": 1447
+    },
+    "monthly_quote_rpm_correlation": {
+      "2025-01": 0.4467,
+      "2025-02": 0.479,
+      "2025-03": 0.4858,
+      "2025-04": -0.4717,
+      "2025-05": -0.4592,
+      "2025-06": 0.4766,
+      "2025-07": -0.4683,
+      "2025-08": -0.0136,
+      "2025-09": 0.4814,
+      "2025-10": -0.434
+    }
+  },
+  "final_fit": {
+    "labeled_rows": 48000,
+    "rows_used": 47325,
+    "weight_median_lb": 31493.5,
+    "market_index_median": 1.0558,
+    "log_rate_level_adjustment": 0.019996248786832815,
+    "validation_predictions": 12000,
+    "december_predictions": 31
+  }
+}
